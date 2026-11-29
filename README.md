@@ -215,21 +215,20 @@ Sunday                   19 commits          ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    6 hrs 3 mins        ███████████░░░░░░░░░░░░░░   45.66 % 
-Python                   3 hrs 11 mins       ██████░░░░░░░░░░░░░░░░░░░   24.04 % 
-JavaScript               2 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   20.32 % 
-JSON                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
-CSS                      18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
+Other                    6 hrs               ███████████░░░░░░░░░░░░░░   45.39 % 
+Python                   3 hrs 11 mins       ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
+JavaScript               2 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   20.42 % 
+JSON                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
+CSS                      18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
 
 🔥 Editors: 
-VS Code                  8 hrs 17 mins       ████████████████░░░░░░░░░   62.36 % 
-Codex Vscode             4 hrs 55 mins       █████████░░░░░░░░░░░░░░░░   37.12 % 
-Antigravity IDE          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+VS Code                  8 hrs 16 mins       ████████████████░░░░░░░░░   62.55 % 
+Codex Vscode             4 hrs 55 mins       █████████░░░░░░░░░░░░░░░░   37.30 % 
 Copilot                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 💻 Operating System: 
-Mac                      13 hrs 17 mins      █████████████████████████   100.00 % 
+Mac                      13 hrs 13 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -249,7 +248,7 @@ Kotlin                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/harshvadhiya/harshvadhiya/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 08:24:35 UTC
+ Last Updated on 29/11/2026 07:57:24 UTC
 <!--END_SECTION:waka-->
 
 ---
