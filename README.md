@@ -170,17 +170,17 @@ class HarshVadhiya:
   Until the first run, the area between the markers stays empty — that's expected.
 -->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-513%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-516%20hrs%204%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-411%20hrs%2058%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-414%20hrs%2038%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-20.09%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 416.2 kB Used in GitHub's Storage 
+> 📦 416.3 kB Used in GitHub's Storage 
  > 
-> 🏆 2,293 Contributions in the Year 2026
+> 🏆 2,296 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -215,18 +215,18 @@ Sunday                   19 commits          ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    4 hrs 51 mins       ████████████░░░░░░░░░░░░░   46.96 % 
-Python                   3 hrs 59 mins       ██████████░░░░░░░░░░░░░░░   38.55 % 
-JavaScript               49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
-HTML                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
-JSON                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
+Python                   4 hrs 17 mins       ██████████░░░░░░░░░░░░░░░   41.25 % 
+Other                    4 hrs 8 mins        ██████████░░░░░░░░░░░░░░░   39.87 % 
+JavaScript               1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.01 % 
+HTML                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
+Text                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
 
 🔥 Editors: 
-VS Code                  8 hrs 21 mins       ████████████████████░░░░░   80.63 % 
-Codex Vscode             2 hrs               █████░░░░░░░░░░░░░░░░░░░░   19.37 % 
+VS Code                  8 hrs 18 mins       ████████████████████░░░░░   79.87 % 
+Codex Vscode             2 hrs 5 mins        █████░░░░░░░░░░░░░░░░░░░░   20.13 % 
 
 💻 Operating System: 
-Mac                      10 hrs 21 mins      █████████████████████████   100.00 % 
+Mac                      10 hrs 23 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -246,7 +246,7 @@ Kotlin                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/harshvadhiya/harshvadhiya/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 08:56:05 UTC
+ Last Updated on 08/12/2026 11:17:04 UTC
 <!--END_SECTION:waka-->
 
 ---
