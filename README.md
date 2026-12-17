@@ -180,7 +180,7 @@ class HarshVadhiya:
 
 > 📦 416.2 kB Used in GitHub's Storage 
  > 
-> 🏆 2,348 Contributions in the Year 2026
+> 🏆 2,350 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -215,18 +215,18 @@ Sunday                   19 commits          ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    8 hrs 24 mins       █████████████░░░░░░░░░░░░   51.46 % 
-Python                   5 hrs 10 mins       ████████░░░░░░░░░░░░░░░░░   31.69 % 
-JavaScript               1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
-JSON                     1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
-CSS                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
+Other                    7 hrs 47 mins       ████████████░░░░░░░░░░░░░   49.09 % 
+Python                   5 hrs 48 mins       █████████░░░░░░░░░░░░░░░░   36.62 % 
+JSON                     1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
+JavaScript               53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
+CSS                      14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 16 mins      █████████████████░░░░░░░░   69.02 % 
-Codex Vscode             5 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   30.98 % 
+VS Code                  9 hrs 53 mins       ████████████████░░░░░░░░░   62.36 % 
+Codex Vscode             5 hrs 58 mins       █████████░░░░░░░░░░░░░░░░   37.64 % 
 
 💻 Operating System: 
-Mac                      16 hrs 20 mins      █████████████████████████   100.00 % 
+Mac                      15 hrs 51 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -246,7 +246,7 @@ Kotlin                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/harshvadhiya/harshvadhiya/main/assets/bar_graph.png)
 
 
- Last Updated on 16/12/2026 12:00:25 UTC
+ Last Updated on 17/12/2026 06:35:43 UTC
 <!--END_SECTION:waka-->
 
 ---
