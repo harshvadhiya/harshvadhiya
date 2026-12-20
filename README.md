@@ -178,15 +178,15 @@ class HarshVadhiya:
 
 **🐱 My GitHub Data** 
 
-> 📦 416.2 kB Used in GitHub's Storage 
+> 📦 416.3 kB Used in GitHub's Storage 
  > 
-> 🏆 2,352 Contributions in the Year 2026
+> 🏆 2,359 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 23 Public Repositories 
  > 
-> 🔑 55 Private Repositories 
+> 🔑 56 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
@@ -215,28 +215,28 @@ Sunday                   19 commits          ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    6 hrs 54 mins       █████████████░░░░░░░░░░░░   50.85 % 
-Python                   5 hrs 4 mins        █████████░░░░░░░░░░░░░░░░   37.37 % 
-JSON                     1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
-JavaScript               23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.93 % 
-CSS                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
+Other                    7 hrs 45 mins       ████████████░░░░░░░░░░░░░   46.18 % 
+Python                   6 hrs 28 mins       ██████████░░░░░░░░░░░░░░░   38.54 % 
+JSON                     1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+JavaScript               24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
+Markdown                 22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
 
 🔥 Editors: 
-VS Code                  8 hrs 38 mins       ████████████████░░░░░░░░░   63.61 % 
-Codex Vscode             4 hrs 56 mins       █████████░░░░░░░░░░░░░░░░   36.39 % 
+VS Code                  10 hrs 48 mins      ████████████████░░░░░░░░░   64.39 % 
+Codex Vscode             5 hrs 58 mins       █████████░░░░░░░░░░░░░░░░   35.61 % 
 
 💻 Operating System: 
-Mac                      13 hrs 35 mins      █████████████████████████   100.00 % 
+Mac                      16 hrs 46 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   50 repos            ████████████░░░░░░░░░░░░░   48.08 % 
-JavaScript               20 repos            █████░░░░░░░░░░░░░░░░░░░░   19.23 % 
-HTML                     12 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
-TypeScript               5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
-Kotlin                   1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
+Python                   51 repos            ████████████░░░░░░░░░░░░░   48.57 % 
+JavaScript               20 repos            █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
+HTML                     12 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
+TypeScript               5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
+Kotlin                   1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
 ```
 
 
@@ -246,7 +246,7 @@ Kotlin                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/harshvadhiya/harshvadhiya/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 05:45:45 UTC
+ Last Updated on 20/12/2026 05:38:16 UTC
 <!--END_SECTION:waka-->
 
 ---
