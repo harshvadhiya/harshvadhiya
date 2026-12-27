@@ -215,21 +215,21 @@ Sunday                   19 commits          ████░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    9 hrs 44 mins       ██████████████░░░░░░░░░░░   54.76 % 
-Python                   3 hrs 58 mins       ██████░░░░░░░░░░░░░░░░░░░   22.41 % 
-JavaScript               1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.97 % 
-JSON                     43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
-TOML                     35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
+Other                    8 hrs 53 mins       ███████████████░░░░░░░░░░   61.01 % 
+Python                   2 hrs 35 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.73 % 
+JavaScript               1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+TOML                     35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 % 
+HTML                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 2 mins       ████████████████░░░░░░░░░   62.14 % 
-Codex Vscode             6 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   35.59 % 
-Antigravity IDE          13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
-Antigravity              9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.92 % 
-Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+VS Code                  8 hrs 52 mins       ███████████████░░░░░░░░░░   60.89 % 
+Codex Vscode             5 hrs 17 mins       █████████░░░░░░░░░░░░░░░░   36.34 % 
+Antigravity IDE          13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
+Antigravity              9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 Operating System: 
-Mac                      17 hrs 46 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 34 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -249,7 +249,7 @@ Kotlin                   1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/harshvadhiya/harshvadhiya/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 06:37:58 UTC
+ Last Updated on 27/12/2026 06:28:42 UTC
 <!--END_SECTION:waka-->
 
 ---
